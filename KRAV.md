@@ -27,9 +27,9 @@
 
 ### SEO
 
-- [ ] Unik och beskrivande `<title>` med ordet "Parkeringsgarage" tidigt
-- [ ] `<meta name="description">` på ca 150 tecken som sammanfattar applikationen
-- [ ] Logisk rubrikhierarki (`<h1>` till `<h2>`, hoppa aldrig över en nivå)
+- [x] Unik och beskrivande `<title>` med ordet "Parkeringsgarage" tidigt
+- [x] `<meta name="description">` på ca 150 tecken som sammanfattar applikationen
+- [x] Logisk rubrikhierarki (`<h1>` till `<h2>`, hoppa aldrig över en nivå)
 
 ### Tillgänglighet (WCAG och ARIA)
 
