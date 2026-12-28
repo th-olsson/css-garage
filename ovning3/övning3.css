@@ -36,6 +36,8 @@ body {
     color: #94a3b8;
     text-decoration: none;
     font-weight: bold;
+    display: inline-block;
+    padding: 0.5rem 1rem;
 }
 
 .menu-links a:hover {
@@ -73,7 +75,7 @@ body {
     border-radius: 8px;
     
     /* LEDTRÅD TILL ELEVERNA: Kontrasten på denna text är alldeles för svag! */
-    color: #475569; 
+    /* color: #475569;  */
     border: 1px solid #334155;
 }
 

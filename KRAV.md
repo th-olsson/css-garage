@@ -40,5 +40,5 @@
 
 ### Lighthouse (Desktop)
 
-- [ ] 100 poäng i Accessibility
-- [ ] 100 poäng i SEO
+- [x] 100 poäng i Accessibility
+- [x] 100 poäng i SEO
