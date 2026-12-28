@@ -19,11 +19,11 @@
 
 ### Semantisk HTML5
 
-- [ ] `<header>` för sidans topp/titel
-- [ ] `<nav>` för menyn
-- [ ] `<main>` för garagets huvudinnehåll
-- [ ] `<section>` för att dela upp kartan och informationsdelen
-- [ ] `<footer>` för upphovsrätten
+- [x] `<header>` för sidans topp/titel
+- [x] `<nav>` för menyn
+- [x] `<main>` för garagets huvudinnehåll
+- [x] `<section>` för att dela upp kartan och informationsdelen
+- [x] `<footer>` för upphovsrätten
 
 ### SEO
 
