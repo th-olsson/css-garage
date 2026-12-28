@@ -33,10 +33,10 @@
 
 ### Tillgänglighet (WCAG och ARIA)
 
-- [ ] Parkeringsrutorna går att tabba till utan JavaScript
-- [ ] Tydlig fokusindikering i CSS när man använder Tab
-- [ ] `aria-label` på varje ruta som säger om den är upptagen eller ledig
-- [ ] `aria-hidden="true"` på bil-emojin
+- [x] Parkeringsrutorna går att tabba till utan JavaScript
+- [x] Tydlig fokusindikering i CSS när man använder Tab
+- [x] `aria-label` på varje ruta som säger om den är upptagen eller ledig
+- [x] `aria-hidden="true"` på bil-emojin
 
 ### Lighthouse (Desktop)
 
