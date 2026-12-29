@@ -14,7 +14,8 @@
 
     <div class="flex flex-col md:flex-row flex-1">
 
-        <nav aria-label="Huvudmeny" class="w-full md:w-1/4 bg-gray-50 p-4 border-b md:border-b-0 md:border-r border-gray-200">
+        <nav aria-label="Huvudmeny"
+            class="w-full md:w-1/4 bg-gray-50 p-4 border-b md:border-b-0 md:border-r border-gray-200">
             <ul class="flex flex-col gap-2">
                 <li><a href="#" aria-current="page"
                         class="block px-4 py-2 rounded bg-blue-600 text-white font-semibold">Översikt (Dashboard)</a>
@@ -30,6 +31,29 @@
 
         <main class="flex-1 p-6">
             <h1 class="text-2xl font-bold">Garageplan A – Status</h1>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-6">
+
+                <div class="p-4 bg-white border border-gray-200 border-l-4 border-l-blue-600 rounded shadow-sm">
+                    <p class="text-xs font-bold uppercase text-gray-600">Intäkter idag</p>
+                    <p class="text-2xl font-bold mt-1">4 500 kr</p>
+                </div>
+
+                <div class="p-4 bg-white border border-gray-200 border-l-4 border-l-blue-600 rounded shadow-sm">
+                    <p class="text-xs font-bold uppercase text-gray-600">Aktuell beläggning</p>
+                    <p class="text-2xl font-bold mt-1">87%</p>
+                </div>
+
+                <div
+                    class="p-4 bg-white border border-gray-200 border-l-4 border-l-red-700 rounded shadow-sm flex items-center justify-between gap-2">
+                    <div>
+                        <p class="text-xs font-bold uppercase text-gray-600">Felanmälda rutor</p>
+                        <p class="text-2xl font-bold mt-1">1 st</p>
+                    </div>
+                    <span class="bg-red-700 text-white text-xs font-bold px-2 py-1 rounded">Åtgärd krävs</span>
+                </div>
+
+            </div>
         </main>
 
     </div>

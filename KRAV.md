@@ -53,10 +53,10 @@
  
 ### Nivå 1: Nyckeltal
  
-- [ ] Tre statistikkort bredvid varandra som staplas på mobil
-- [ ] Kort 1: totala intäkter idag
-- [ ] Kort 2: aktuell beläggning
-- [ ] Kort 3: felanmälda rutor med en röd badge
+- [x] Tre statistikkort bredvid varandra som staplas på mobil
+- [x] Kort 1: totala intäkter idag
+- [x] Kort 2: aktuell beläggning
+- [x] Kort 3: felanmälda rutor med en röd badge
  
 ### Nivå 1: Tabell
  
