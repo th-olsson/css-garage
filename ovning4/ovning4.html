@@ -113,6 +113,29 @@
                     </table>
                 </div>
             </section>
+
+            <section class="mt-8">
+                <h2 class="text-lg font-bold mb-3">Aktuella felanmälningar</h2>
+
+                <div
+                    class="p-4 border border-gray-200 rounded shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-4">
+                    <p><strong class="text-red-700">Ruta 14:</strong> Laddstolpe ur funktion (Kortslutning).</p>
+                    <button type="button" commandfor="fix-dialog" command="show-modal"
+                        class="bg-red-700 text-white font-bold px-4 py-2 rounded cursor-pointer hover:bg-red-800">
+                        Markera som åtgärdad
+                    </button>
+                </div>
+            </section>
+
+            <dialog id="fix-dialog" aria-labelledby="fix-title" class="m-auto p-6 rounded-lg backdrop:bg-black/50">
+                <h2 id="fix-title" class="text-lg font-bold">Vill du markera denna ruta som reparerad?</h2>
+                <form method="dialog" class="flex justify-end gap-4 mt-6">
+                    <button type="submit"
+                        class="border border-gray-400 px-4 py-2 rounded cursor-pointer hover:bg-gray-100">Stäng</button>
+                    <button type="submit"
+                        class="bg-blue-600 text-white font-bold px-4 py-2 rounded cursor-pointer hover:bg-blue-700">Bekräfta</button>
+                </form>
+            </dialog>
         </main>
 
     </div>

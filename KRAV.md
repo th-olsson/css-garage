@@ -66,10 +66,10 @@
  
 ### Nivå 1: Felanmälan
  
-- [ ] Sektion som visar felanmälda rutor
-- [ ] Röd knapp med texten "Markera som åtgärdad" eller "Åtgärda"
-- [ ] Knappen öppnar en modal med frågan "Vill du markera denna ruta som reparerad?"
-- [ ] Modalen har en Stäng-knapp och en Bekräfta-knapp
+- [x] Sektion som visar felanmälda rutor
+- [x] Röd knapp med texten "Markera som åtgärdad" eller "Åtgärda"
+- [x] Knappen öppnar en modal med frågan "Vill du markera denna ruta som reparerad?"
+- [x] Modalen har en Stäng-knapp och en Bekräfta-knapp
  
 ### Nivå 2: WCAG och tillgänglighet (extra)
  
