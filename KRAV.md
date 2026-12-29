@@ -47,9 +47,9 @@
  
 ### Nivå 1: Layout
  
-- [ ] Vänstermeny på desktop som döljs eller flyttas till toppen på mobil
-- [ ] Responsiv layout med `flex`/`grid` och brytpunkter som `md:w-1/4` och `md:flex-row`
-- [ ] `<nav>` för sidofältet, `<header>` för toppen och `<main>` för huvudinnehållet
+- [x] Vänstermeny på desktop som döljs eller flyttas till toppen på mobil
+- [x] Responsiv layout med `flex`/`grid` och brytpunkter som `md:w-1/4` och `md:flex-row`
+- [x] `<nav>` för sidofältet, `<header>` för toppen och `<main>` för huvudinnehållet
  
 ### Nivå 1: Nyckeltal
  
