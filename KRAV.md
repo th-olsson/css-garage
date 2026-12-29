@@ -60,9 +60,9 @@
  
 ### Nivå 1: Tabell
  
-- [ ] Responsiv tabell med de 5 senaste bilarna som parkerat
-- [ ] Kolumner för registreringsnummer, tidpunkt (incheckad), rutans nummer och status
-- [ ] Grön badge för "Aktiv" och grå badge för "Avslutad"
+- [x] Responsiv tabell med de 5 senaste bilarna som parkerat
+- [x] Kolumner för registreringsnummer, tidpunkt (incheckad), rutans nummer och status
+- [x] Grön badge för "Aktiv" och grå badge för "Avslutad"
  
 ### Nivå 1: Felanmälan
  
