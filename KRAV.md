@@ -73,6 +73,6 @@
  
 ### Nivå 2: WCAG och tillgänglighet (extra)
  
-- [ ] `aria-label` på alla ikoner och knappar som bara har en symbol
-- [ ] Tangentbordsfokus flyttas till modalen när den öppnas
-- [ ] Färgkontrasten på text, badges och bakgrund klarar WCAG (kontrollerat med Lighthouse)
+- [x] `aria-label` på alla ikoner och knappar som bara har en symbol
+- [x] Tangentbordsfokus flyttas till modalen när den öppnas
+- [x] Färgkontrasten på text, badges och bakgrund klarar WCAG (kontrollerat med Lighthouse)
